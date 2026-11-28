@@ -4,3 +4,4 @@ wrangler.jsonc
 .dev.vars
 node_modules
 .wrangler
+.git
